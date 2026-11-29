@@ -4,25 +4,25 @@
 
 I design, build and test software from concept to implementation, with an emphasis on practical workflows, clear interfaces, maintainable engineering and privacy-conscious design. My wider interests include audio software, data analysis and machine learning.
 
-## Development Update — November 2026
+## Development Update — 29 November 2026
 
-Development continues across several private desktop software projects, with recent work focused on operational AI governance, application reliability, security and testing.
+Development continues across private desktop software projects, with recent work focused on governance reporting, software reliability and verification.
 
 **Praesera — AI Governance & Compliance**
 
-Continued development of the governance interface, shared navigation and record-management workflows. Recent work has included persistent test environments, validation improvements, governance documentation and verified backup procedures.
+Expanded governance reporting to support individual AI system and organisation-wide portfolio reports, including interactive summaries, recorded governance findings and local PDF and Excel exports. Functional testing has progressed, with further presentation and verification work planned.
 
 **GovernanceWatch — AI Governance Intelligence**
 
-Extended structured incident-evidence handling and human verification workflows, with additional testing of source ingestion, review processes and application reliability.
+Ongoing development priorities include structured evidence analysis, source traceability and human verification of governance intelligence.
 
 **RegulaLearn — Regulatory Learning**
 
-Continued development and evaluation of the regulatory learning application, with a focus on practical scenarios and privacy-conscious local storage.
+The regulatory learning application remains in private development, with an emphasis on practical scenarios and privacy-conscious local storage.
 
 **Engineering & Quality Assurance**
 
-Ongoing work across application testing, software validation, controlled development environments, security boundaries and recovery procedures.
+Continued emphasis on automated testing, controlled development environments and evidence-based verification. Accessibility documentation and more systematic accessibility testing are planned as future development requirements.
 
 All principal software products remain in private development. Source code, internal architecture and unreleased interfaces are not publicly distributed.
 
