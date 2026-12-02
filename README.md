@@ -4,9 +4,9 @@
 
 I design, build and test software from concept to implementation, with an emphasis on practical workflows, clear interfaces, maintainable engineering and privacy-conscious design. My wider interests include audio software, data analysis and machine learning.
 
-## Development Update — 29 November 2026
+## Development Update — 2 December 2026
 
-Development continues across private desktop software projects, with recent work focused on governance reporting, software reliability and verification.
+Development continues across private desktop software projects, with recent work focused on governance reporting, software reliability and verification. The development direction has been streamlined to avoid maintaining overlapping standalone regulatory software.
 
 **Praesera — AI Governance & Compliance**
 
@@ -14,7 +14,7 @@ Expanded governance reporting to support individual AI system and organisation-w
 
 **GovernanceWatch — AI Governance Intelligence**
 
-Ongoing development priorities include structured evidence analysis, source traceability and human verification of governance intelligence.
+GovernanceWatch is the primary focus for future regulatory and legislative intelligence work, including evidence analysis, source traceability and human verification. A separate regulatory update utility is no longer being pursued as a standalone product; no software or unreleased implementation details are being published.
 
 **RegulaLearn — Regulatory Learning**
 
@@ -48,7 +48,7 @@ A desktop application for collecting, reviewing and analysing AI governance news
 
 GovernanceWatch supports relevance assessment, structured analysis and drafting, with human review built into the process before anything is published externally.
 
-Recent improvements include more reliable source-refresh reporting, topic-based navigation and clearer review workflows, supporting evidence-led analysis of AI governance developments.
+Recent improvements include more reliable source-refresh reporting, topic-based navigation and clearer review workflows. Future legislative research and change-tracking work will be considered within GovernanceWatch rather than developed as a separate overlapping application.
 
 **Technologies:** React, TypeScript, Tauri, Rust and SQLite.
 
