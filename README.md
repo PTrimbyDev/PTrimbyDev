@@ -4,13 +4,13 @@
 
 I design, build and test software from concept to implementation, with an emphasis on practical workflows, clear interfaces, maintainable engineering and privacy-conscious design. My wider interests include audio software, data analysis and machine learning.
 
-## Development Update — 2 December 2026
+## Development Update — 6 December 2026
 
 Development continues across private desktop software projects, with recent work focused on governance reporting, software reliability and verification. The development direction has been streamlined to avoid maintaining overlapping standalone regulatory software.
 
 **Praesera — AI Governance & Compliance**
 
-Expanded governance reporting to support individual AI system and organisation-wide portfolio reports, including interactive summaries, recorded governance findings and local PDF and Excel exports. Functional testing has progressed, with further presentation and verification work planned.
+Development has progressed across governance reporting, data integrity and security-by-design engineering. Recent work includes the integration of Argon2id credential-verification primitives and continued automated testing, with 640 regression tests passing. Production authentication remains under development.
 
 **GovernanceWatch — AI Governance Intelligence**
 
