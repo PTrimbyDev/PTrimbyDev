@@ -4,27 +4,35 @@
 
 I design, build and test software from concept to implementation, with an emphasis on practical workflows, clear interfaces, maintainable engineering and privacy-conscious design. My wider interests include audio software, data analysis and machine learning.
 
-## Development Update — 6 December 2026
+## Development Update — 11 December 2026
 
-Development continues across private desktop software projects, with recent work focused on governance reporting, software reliability and verification. The development direction has been streamlined to avoid maintaining overlapping standalone regulatory software.
+Development continues across private desktop software projects, with an emphasis on operational AI governance, privacy engineering, defensive security and evidence-based verification.
 
 **Praesera — AI Governance & Compliance**
 
-Development has progressed across governance reporting, data integrity and security-by-design engineering. Recent work includes the integration of Argon2id credential-verification primitives and continued automated testing, with 640 regression tests passing. Production authentication remains under development.
+Development continues across the local-first AI governance workspace, with particular attention to governance workflows, data integrity, interface consistency and technical assurance.
 
 **GovernanceWatch — AI Governance Intelligence**
 
-GovernanceWatch is the primary focus for future regulatory and legislative intelligence work, including evidence analysis, source traceability and human verification. A separate regulatory update utility is no longer being pursued as a standalone product; no software or unreleased implementation details are being published.
+Development continues to focus on reliable regulatory intelligence, authoritative-source traceability, structured analysis and human verification.
 
 **RegulaLearn — Regulatory Learning**
 
-The regulatory learning application remains in private development, with an emphasis on practical scenarios and privacy-conscious local storage.
+Work continues on practical regulatory decision-training, scenario-based learning and privacy-conscious desktop architecture.
 
-**Engineering & Quality Assurance**
+**Privacy and Website Governance**
 
-Continued emphasis on automated testing, controlled development environments and evidence-based verification. Accessibility documentation and more systematic accessibility testing are planned as future development requirements.
+The Praesera and RegulaLearn websites have undergone privacy and security reviews, including updated privacy notices, the removal of unnecessary visitor analytics and verification of selected website privacy controls.
 
-All principal software products remain in private development. Source code, internal architecture and unreleased interfaces are not publicly distributed.
+Publicly available resources can be accessed without account registration or email submission.
+
+**Engineering and Quality Assurance**
+
+Development remains focused on controlled implementation, automated testing, technical verification, enforceable boundaries and accountable human oversight.
+
+**Governance must be engineered into the system itself, not merely documented around it.**
+
+All principal software products remain in private, pre-release development. Source code, confidential research and unreleased implementation details are not publicly distributed.
 
 ## Current Projects
 
@@ -42,6 +50,8 @@ Praesera remains in private, pre-release development, with an emphasis on eviden
 
 *Status: Private development, pre-release. Public information is limited to selected product details.*
 
+[Visit Praesera](https://praesera.com/)
+
 ### GovernanceWatch
 
 A desktop application for collecting, reviewing and analysing AI governance news and developments from official sources.
@@ -56,7 +66,9 @@ Recent improvements include more reliable source-refresh reporting, topic-based 
 
 A desktop-first regulatory decision-training application built around fictional workplace scenarios, learner choices, reasoned feedback and references to authoritative sources.
 
-The current **Privacy & Data Protection evaluation build** contains 10 learner-facing scenarios. Progress is stored locally, and specialist content review remains pending.
+The platform combines practical decision scenarios, multi-stage Case Labs, local search and mapped learning coverage.
+
+Progress is stored locally, and specialist content review remains pending.
 
 **Technologies:** React, TypeScript, Tauri and Rust.
 
@@ -101,10 +113,21 @@ A Linux desktop audio application exploring ambient sound generation and origina
 
 I use AI-assisted development as part of a broader engineering workflow that includes version control, testing, code review and verification. I review generated code, make implementation decisions and take responsibility for the resulting software.
 
-I favour local-first architectures and privacy-conscious design where they suit the application. I also distinguish private product development from selected public projects, sharing work where it is appropriate without treating every project as a public release.
+My approach emphasises:
+
+- Privacy and security by design.
+- Local-first architecture where appropriate.
+- Enforceable technical boundaries.
+- Accountable human oversight.
+- Evidence-based verification.
+- Maintainable software engineering.
+- Controlled development and safe recovery.
+
+Private product development remains separate from selected public projects. Development capabilities and limitations are communicated transparently without disclosing confidential implementation details.
 
 ## Links & Contact
 
 - [LinkedIn](https://www.linkedin.com/in/paul-trimby-8b4329429)
+- [Praesera](https://praesera.com/)
 - [RegulaLearn](https://regulalearn.com/)
 - **Email:** [info@praesera.com](mailto:info@praesera.com)
