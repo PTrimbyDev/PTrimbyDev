@@ -4,35 +4,22 @@
 
 I design, build and test software from concept to implementation, with an emphasis on practical workflows, clear interfaces, maintainable engineering and privacy-conscious design. My wider interests include audio software, data analysis and machine learning.
 
-## Development Update — 11 December 2026
+## Development Update — 23 December 2026
 
-Development continues across private desktop software projects, with an emphasis on operational AI governance, privacy engineering, defensive security and evidence-based verification.
+Development continues across several independent software projects, with an emphasis on operational reliability, security-by-design and practical usability.
 
-**Praesera — AI Governance & Compliance**
+Recent progress includes:
 
-Development continues across the local-first AI governance workspace, with particular attention to governance workflows, data integrity, interface consistency and technical assurance.
+- Continued refinement of AI governance workflows, reporting and evidence management, with a regression baseline of 768 tests.
+- Improved application accessibility, navigation and consistent date handling.
+- Continued development of local AI research and document-processing capabilities.
+- Progress in defensive cybersecurity monitoring and isolated security research.
+- Refinement of secure local data management and portable desktop applications.
+- Continued development of professional learning and research tools.
 
-**GovernanceWatch — AI Governance Intelligence**
+The current focus remains functional verification, operational resilience and controlled development rather than premature software release.
 
-Development continues to focus on reliable regulatory intelligence, authoritative-source traceability, structured analysis and human verification.
-
-**RegulaLearn — Regulatory Learning**
-
-Work continues on practical regulatory decision-training, scenario-based learning and privacy-conscious desktop architecture.
-
-**Privacy and Website Governance**
-
-The Praesera and RegulaLearn websites have undergone privacy and security reviews, including updated privacy notices, the removal of unnecessary visitor analytics and verification of selected website privacy controls.
-
-Publicly available resources can be accessed without account registration or email submission.
-
-**Engineering and Quality Assurance**
-
-Development remains focused on controlled implementation, automated testing, technical verification, enforceable boundaries and accountable human oversight.
-
-**Governance must be engineered into the system itself, not merely documented around it.**
-
-All principal software products remain in private, pre-release development. Source code, confidential research and unreleased implementation details are not publicly distributed.
+All active development repositories and implementation details remain private.
 
 ## Current Projects
 
