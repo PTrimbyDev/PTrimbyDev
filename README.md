@@ -4,20 +4,17 @@
 
 I design, build and test software from concept to implementation, with an emphasis on practical workflows, clear interfaces, maintainable engineering and privacy-conscious design. My wider interests include audio software, data analysis and machine learning.
 
-## Development Update — 23 December 2026
+## Development Update — 30 December 2026
 
-Development continues across several independent software projects, with an emphasis on operational reliability, security-by-design and practical usability.
+Recent work has focused on making governance software easier to use across desktop window sizes and strengthening confidence in local data recovery.
 
-Recent progress includes:
+- Refined Praesera’s AI Systems portfolio so tables, status indicators and navigation remain readable as the window is resized.
+- Improved alignment and spacing across the portfolio, including owner and governance status fields.
+- Strengthened isolated backup verification and recovery checks while preserving the active TEST workspace.
+- Continued development of Vela’s local AI capabilities, including a Studio interface for quantum computing workflows.
+- Continued work on privacy-conscious desktop applications, regulatory learning and defensive security research.
 
-- Continued refinement of AI governance workflows, reporting and evidence management, with a regression baseline of 768 tests.
-- Improved application accessibility, navigation and consistent date handling.
-- Continued development of local AI research and document-processing capabilities.
-- Progress in defensive cybersecurity monitoring and isolated security research.
-- Refinement of secure local data management and portable desktop applications.
-- Continued development of professional learning and research tools.
-
-The current focus remains functional verification, operational resilience and controlled development rather than premature software release.
+The focus remains on maintainable software, practical workflows and evidence-based testing. Praesera remains in pre-release development.
 
 All active development repositories and implementation details remain private.
 
@@ -27,9 +24,9 @@ All active development repositories and implementation details remain private.
 
 A local-first desktop workspace for operational AI governance, risk and compliance.
 
-Recent development has focused on strengthening Praesera's operational AI governance interface, including the AI Systems portfolio, governance dashboard, Governance Priorities and Governance History.
+Recent development has focused on responsive desktop layouts, clearer AI Systems portfolio presentation and consistent shared interface styling. Governance Review, assessments, decisions, actions and reporting continue to support connected professional workflows.
 
-Work has also included responsive interface improvements, consistent shared styling and technical assurance reviews.
+Local data protection and recovery verification have also been strengthened through isolated testing. The application remains under private development.
 
 Praesera remains in private, pre-release development, with an emphasis on evidence traceability, human oversight, maintainable engineering and local-first data protection.
 
